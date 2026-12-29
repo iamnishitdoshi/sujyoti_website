@@ -6,7 +6,7 @@
      Paste your Web3Forms access key below (free at https://web3forms.com,
      registered to info@sujyoti.com). Until a key is set, forms open the
      visitor's email app with the enquiry filled in, addressed to info@sujyoti.com. */
-  var WEB3FORMS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE';
+  var WEB3FORMS_KEY = '6f58d337-be3b-4cce-a0d5-c0ab606b8c7d';
   var TO_EMAIL = 'info@sujyoti.com';
   var keyIsSet = WEB3FORMS_KEY.indexOf('PASTE_') !== 0;
 

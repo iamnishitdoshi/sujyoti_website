@@ -70,8 +70,8 @@ p{margin:0}
 
 /* contour backgrounds */
 .contour{position:relative;overflow:hidden}
-.contour::before{content:"";position:absolute;inset:0;background:url(../img/contour-blue.svg) right center/auto 140% no-repeat;pointer-events:none}
-.contour.on-blue::before{background-image:url(../img/contour-white.svg)}
+.contour::before{content:"";position:absolute;inset:0;background:url(contour-blue.svg) right center/auto 140% no-repeat;pointer-events:none}
+.contour.on-blue::before{background-image:url(contour-white.svg)}
 .contour>*{position:relative}
 
 /* home hero */
